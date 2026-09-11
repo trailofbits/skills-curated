@@ -1,0 +1,9 @@
+{
+  "name": "yylo-ledger",
+  "version": "1.0.0",
+  "description": "Operate YYLO Ledger task management and source-of-truth boundaries: task create, list, search, update, dependencies, ordering, and merge operations for Git-native agent task boards.",
+  "author": {
+    "name": "YYLO",
+    "url": "https://github.com/yylo-dev/yylo-skills"
+  }
+}

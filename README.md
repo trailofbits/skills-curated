@@ -25,6 +25,7 @@ Everything here has been code-reviewed by Trail of Bits staff. We're sharing it 
 | [python-code-simplifier](plugins/python-code-simplifier/) | Simplify and refine Python code for clarity and maintainability |
 | [react-pdf](plugins/react-pdf/) | Generate PDF documents with React-PDF (flexbox layout, SVG, custom fonts) |
 | [skill-extractor](plugins/skill-extractor/) | Extract reusable skills from work sessions |
+| [yylo-ledger](plugins/yylo-ledger/) | Operate YYLO Ledger task management: Git-native task boards with dependencies, ordering, and merge for coding agents |
 
 ### Security
 
