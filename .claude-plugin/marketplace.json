@@ -6,7 +6,7 @@
   },
   "metadata": {
     "version": "1.0.0",
-    "description": "Curated, community-vetted Claude Code plugins reviewed for quality and safety"
+    "description": "Agent skills and plugins reviewed for quality and safety by Trail of Bits"
   },
   "plugins": [
     {

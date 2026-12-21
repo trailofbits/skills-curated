@@ -1,6 +1,7 @@
 # Curated Skills Marketplace
 
-Trail of Bits' reviewed and approved Claude Code plugins. Every skill and marketplace here has been vetted for quality and safety.
+Trail of Bits reviews the agent skills and plugins in this marketplace for quality and safety.
+You can install them with Codex or Claude Code.
 
 ## Why This Exists
 
@@ -10,10 +11,31 @@ Everything here has been code-reviewed by Trail of Bits staff. We're sharing it 
 
 ## Installation
 
+### Codex CLI
+
+Add the marketplace and list its plugins in your terminal.
+
+```sh
+codex plugin marketplace add trailofbits/skills-curated
+codex plugin list --marketplace skills-curated
+```
+
+Use the full plugin name from the list. This example installs [humanizer](plugins/humanizer/).
+
+```sh
+codex plugin add humanizer@skills-curated
+```
+
+### Claude Code
+
+In a Claude Code session, add the marketplace and open the plugin menu.
+
 ```
 /plugin marketplace add trailofbits/skills-curated
-/plugin menu
+/plugin
 ```
+
+Choose a plugin from the **Discover** tab to install it.
 
 ## Available Plugins
 
@@ -105,7 +127,8 @@ Found a marketplace not on the list? [Open an issue](https://github.com/trailofb
 
 ### 3. Submit an individual skill
 
-Using a skill from an unapproved source? Open a PR to add it here. See [CLAUDE.md](CLAUDE.md) for authoring guidelines. Every PR gets code review — we read every line of hooks and scripts.
+Using a skill from an unapproved source? Read the [authoring guidelines](AGENTS.md) and open a PR
+to add it here. We review every PR and read every line of the hooks and scripts.
 
 When submitting an external skill, include attribution in the plugin's README: where it came from (link to the original repo or author) and any modifications you made. See the [humanizer README](plugins/humanizer/README.md) for an example.
 

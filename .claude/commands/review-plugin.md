@@ -1,7 +1,7 @@
 ---
 name: review-plugin
 description: >-
-  Reviews a plugin for quality, correctness, and CLAUDE.md conformance.
+  Reviews a plugin for quality, correctness, and conformance to AGENTS.md.
   Fixes all issues found. Use after importing or modifying a plugin.
 allowed-tools:
   - Bash
@@ -109,9 +109,9 @@ Cross-reference documentation against actual files and script behavior.
    actually be invoked by the scripts. WARN if a listed prerequisite isn't
    used, or if an unlisted tool is required.
 
-## Category C: CLAUDE.md Conformance
+## Category C: AGENTS.md Conformance
 
-Check against project standards from CLAUDE.md.
+Check against the project standards in `AGENTS.md` at the repository root.
 
 1. **Frontmatter `name`** — must match the plugin directory name (kebab-case,
    ≤64 chars). BLOCK if mismatched.
