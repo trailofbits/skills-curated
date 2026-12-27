@@ -48,3 +48,5 @@ Libraries like ReportLab, WeasyPrint, or fpdf2 work, but React-PDF has real adva
 - **Source:** [molefrog/skills](https://github.com/molefrog/skills)
 - **Author:** molefrog
 - **License:** MIT
+
+Trail of Bits reformatted Python examples with Ruff.

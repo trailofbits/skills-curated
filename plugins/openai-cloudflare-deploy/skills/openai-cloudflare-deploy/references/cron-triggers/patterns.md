@@ -1,3 +1,4 @@
+<!-- Trail of Bits reformatted the Python examples for this plugin. -->
 # Cron Triggers Patterns
 
 ## API Data Sync
@@ -139,10 +140,13 @@ export default {
 ```python
 from workers import WorkerEntrypoint
 
+
 class Default(WorkerEntrypoint):
     async def scheduled(self, controller, env, ctx):
         data = await env.MY_KV.get("key")
-        ctx.waitUntil(env.DB.execute("DELETE FROM logs WHERE created_at < datetime('now', '-7 days')"))
+        ctx.waitUntil(
+            env.DB.execute("DELETE FROM logs WHERE created_at < datetime('now', '-7 days')")
+        )
 ```
 
 ## Testing Patterns
@@ -173,7 +177,7 @@ describe("Scheduled Handler", () => {
     await worker.scheduled(controller, env, ctx);
     expect(await env.MY_KV.get("last_run")).toBeDefined();
   });
-  
+
   it("calls noRetry on duplicate", async () => {
     const controller = { scheduledTime: 1704067200000, cron: "0 2 * * *", type: "scheduled" as const, noRetry: vi.fn() };
     await env.EXECUTIONS.put("0 2 * * *-1704067200000", "1");

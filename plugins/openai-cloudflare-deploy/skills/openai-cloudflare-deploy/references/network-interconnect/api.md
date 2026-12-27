@@ -1,3 +1,4 @@
+<!-- Trail of Bits reformatted the Python examples for this plugin. -->
 # CNI API Reference
 
 See [README.md](README.md) for overview.
@@ -36,7 +37,7 @@ GET    /accounts/{account_id}/cni/interconnects/{icon}/loa   # Returns PDF
 DELETE /accounts/{account_id}/cni/interconnects/{icon}
 ```
 
-**Create Body:** `account`, `slot_id`, `type`, `facility`, `speed`, `name`, `description`  
+**Create Body:** `account`, `slot_id`, `type`, `facility`, `speed`, `name`, `description`
 **Status Values:** `active` | `healthy` | `unhealthy` | `pending` | `down`
 
 **Response Example:**
@@ -157,11 +158,15 @@ client = Cloudflare(api_token=os.environ["CF_TOKEN"])
 
 # List, create, status (same pattern as TypeScript)
 client.network_interconnects.interconnects.list(account_id=id)
-client.network_interconnects.interconnects.create(account_id=id, account=id, slot_id="slot_abc", type="direct", facility="EWR1", speed="10G")
+client.network_interconnects.interconnects.create(
+    account_id=id, account=id, slot_id="slot_abc", type="direct", facility="EWR1", speed="10G"
+)
 client.network_interconnects.interconnects.get(account_id=id, icon=icon_id)
 
 # CNI objects and slots
-client.network_interconnects.cnis.create(account_id=id, cust_ip="192.0.2.1/31", cf_ip="192.0.2.0/31", bgp_asn=65000)
+client.network_interconnects.cnis.create(
+    account_id=id, cust_ip="192.0.2.1/31", cf_ip="192.0.2.0/31", bgp_asn=65000
+)
 client.network_interconnects.slots.list(account_id=id, occupied=False)
 ```
 

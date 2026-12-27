@@ -151,7 +151,7 @@ import fitz
 doc = fitz.open("document.pdf")
 for i, page in enumerate(doc):
     pix = page.get_pixmap(dpi=200)
-    pix.save(f"page-{i+1}.png")
+    pix.save(f"page-{i + 1}.png")
 ```
 
 ## Rendering Methods

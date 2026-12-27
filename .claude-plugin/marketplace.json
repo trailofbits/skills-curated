@@ -51,16 +51,6 @@
       "source": "./plugins/ffuf-web-fuzzing"
     },
     {
-      "name": "wooyun-legacy",
-      "version": "1.0.0",
-      "description": "Web vulnerability testing methodology distilled from 88,636 real-world cases from the WooYun vulnerability database (2010-2016)",
-      "author": {
-        "name": "tanweai / wooyun-legacy contributors",
-        "url": "https://github.com/tanweai/wooyun-legacy"
-      },
-      "source": "./plugins/wooyun-legacy"
-    },
-    {
       "name": "openai-cloudflare-deploy",
       "version": "1.0.0",
       "description": "Deploy applications and infrastructure to Cloudflare using Workers, Pages, and related platform services. Use when the user asks to deploy, host, publish, or set up a project on Cloudflare. Originally from OpenAI's curated skills catalog.",
@@ -249,16 +239,6 @@
         "url": "https://github.com/rohunvora/x-research-skill"
       },
       "source": "./plugins/x-research"
-    },
-    {
-      "name": "scv-scan",
-      "version": "1.0.0",
-      "description": "Audits Solidity codebases for smart contract vulnerabilities using a four-phase workflow covering 36 vulnerability classes.",
-      "author": {
-        "name": "kadenzipfel",
-        "url": "https://github.com/kadenzipfel/scv-scan"
-      },
-      "source": "./plugins/scv-scan"
     },
     {
       "name": "react-pdf",

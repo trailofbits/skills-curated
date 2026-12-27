@@ -42,3 +42,5 @@ The plugin includes a Stop hook that reports phase completion status when a sess
 ## Credits
 
 Based on [OthmanAdi/planning-with-files](https://github.com/OthmanAdi/planning-with-files), which implements context engineering principles from [Manus](https://manus.im/blog/Context-Engineering-for-AI-Agents-Lessons-from-Building-Manus). Restructured as a curated Claude Code plugin with multi-IDE bloat removed, expensive hooks dropped, and templates cleaned up.
+
+The upstream project uses the [MIT license](LICENSE). See the [original notice](https://github.com/OthmanAdi/planning-with-files/blob/4292f000a15ecf07a6d0900ab495b80864de2a15/LICENSE).
