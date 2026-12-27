@@ -29,4 +29,4 @@ All changes preserve exact functionality — only how the code reads changes, ne
 - **Source:** [anthropics/claude-plugins-official](https://github.com/anthropics/claude-plugins-official/tree/main/plugins/code-simplifier)
 - **Author:** Anthropic
 - **Adaptation:** TypeScript/React standards replaced with Python equivalents
-- **License:** Not specified
+- The upstream agent carries the [Apache 2.0 license](LICENSE). See the [upstream notice](https://github.com/anthropics/claude-plugins-official/blob/aecd4c852f10b466245f18383fa6aad8c0b10d57/plugins/code-simplifier/LICENSE).

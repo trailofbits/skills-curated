@@ -38,3 +38,5 @@ Based on [Wikipedia:Signs of AI writing](https://en.wikipedia.org/wiki/Wikipedia
 ## Credits
 
 Original skill by [blader/humanizer](https://github.com/blader/humanizer). Restructured for the curated skills marketplace.
+
+The upstream project uses the [MIT license](LICENSE). See the [original notice](https://github.com/blader/humanizer/blob/3e1da8bfce43ecbe43a56f3cb00b62fbdf1cbd56/LICENSE).

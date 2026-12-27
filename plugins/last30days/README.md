@@ -50,3 +50,5 @@ Environment variables (`OPENAI_API_KEY`, `XAI_API_KEY`) override the config file
 ## Credits
 
 Based on [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill), licensed under MIT.
+
+The upstream project uses the [MIT license](LICENSE). See the [original notice](https://github.com/mvanhorn/last30days-skill/blob/5e5d586f7d06/LICENSE).
