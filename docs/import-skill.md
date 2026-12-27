@@ -1,18 +1,4 @@
----
-name: import-skill
-description: >-
-  Import a skill from a GitHub URL into the curated marketplace.
-  Downloads, transforms to meet plugin standards, validates, and creates a PR.
-allowed-tools:
-  - Bash
-  - Read
-  - Write
-  - Edit
-  - Grep
-  - Glob
----
-
-# /import-skill -- Import a Skill from GitHub
+# Import a skill from GitHub
 
 Import an external skill into the curated marketplace. Takes a GitHub URL,
 fetches the source, transforms it to meet plugin standards, validates, and
@@ -271,7 +257,7 @@ a "Security Notes" section.
 
 ### Step 18: Deep review
 
-Read `.claude/commands/review-plugin.md` and execute its full review process
+Read `docs/review-plugin.md` and execute its full review process
 against `plugins/{name}/`. Fix all BLOCK and WARN findings. After fixing,
 re-run linters (Step 15) to confirm the fixes are clean. Save the review
 summary for inclusion in the PR body (Step 21).
