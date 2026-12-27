@@ -1,18 +1,4 @@
----
-name: review-plugin
-description: >-
-  Reviews a plugin for quality, correctness, and conformance to AGENTS.md.
-  Fixes all issues found. Use after importing or modifying a plugin.
-allowed-tools:
-  - Bash
-  - Read
-  - Write
-  - Edit
-  - Grep
-  - Glob
----
-
-# /review-plugin — Deep Plugin Quality Review
+# Review a plugin
 
 Review a plugin directory for quality, correctness, and conformance to
 project standards. Finds issues, fixes them, and reports what changed.
