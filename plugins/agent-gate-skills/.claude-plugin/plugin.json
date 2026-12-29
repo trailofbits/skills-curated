@@ -1,0 +1,18 @@
+{
+  "name": "agent-gate-skills",
+  "description": "Gates that make agent claims verifiable before they leave: completion claims, bug fixes, external posts, bug reports, untrusted structured input.",
+  "version": "1.2.0",
+  "author": {
+    "name": "Guigui Wang",
+    "email": "wangguigui@correctover.com"
+  },
+  "license": "MIT",
+  "homepage": "https://github.com/DSHCorrectover/agent-gate-skills",
+  "skills": [
+    "skills/verification-gate",
+    "skills/systematic-debugging-gate",
+    "skills/browser-dom-semantics",
+    "skills/github-issue-discipline",
+    "skills/untrusted-parse-gate"
+  ]
+}
