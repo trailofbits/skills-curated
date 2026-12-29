@@ -55,6 +55,7 @@ Choose a plugin from the **Discover** tab to install it.
 | [ffuf-web-fuzzing](plugins/ffuf-web-fuzzing/) | Expert guidance for ffuf web fuzzing during authorized penetration testing |
 | [ghidra-headless](plugins/ghidra-headless/) | Reverse engineer binaries using Ghidra's headless analyzer |
 | [security-awareness](plugins/security-awareness/) | Recognize and avoid phishing, credential theft, and social engineering during agent operation |
+| [agent-gate-skills](plugins/agent-gate-skills/) | Input-validation and verification gates for agent pipelines (parse guards, evidence verification, debug discipline, DOM semantics, issue discipline) |
 
 ### Productivity
 

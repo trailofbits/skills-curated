@@ -279,6 +279,16 @@
         "url": "https://github.com/mattpocock/skills"
       },
       "source": "./plugins/productivity"
+    },
+    {
+      "name": "agent-gate-skills",
+      "version": "1.2.0",
+      "description": "Five input-validation and verification gate skills for agent pipelines: untrusted-parse-gate, verification-gate, systematic-debugging-gate, browser-dom-semantics, github-issue-discipline. Independent implementation; untrusted-parse-gate methodology credited to the garak LLM-vulnerability scanner (NVIDIA).",
+      "author": {
+        "name": "DSHCorrectover",
+        "url": "https://github.com/DSHCorrectover/agent-gate-skills"
+      },
+      "source": "./plugins/agent-gate-skills"
     }
   ]
 }
